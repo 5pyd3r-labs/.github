@@ -13,5 +13,10 @@ No fluff. No forks-for-the-sake-of-it. Everything here is either actively used, 
 - Static sites and web deployments
 - Experiments that graduated from scratch
 
+<div align="center">
+  <img src="./banner.svg" alt="success acrostic banner">
+</div>
+
+---
 **Maintained by** → [5pyD3R](https://github.com/3rr0r-505) · [5pyd3r.org](https://5pyd3r.org)
 
