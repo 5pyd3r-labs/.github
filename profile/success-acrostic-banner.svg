@@ -1,0 +1,117 @@
+<svg width="100%" viewBox="0 0 512 428" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <style>
+    .bg{fill:#080808;}
+    .ttl{font-family:monospace;font-size:10px;fill:#444;letter-spacing:0.22em;}
+    .ltr{font-family:monospace;font-size:38px;font-weight:700;}
+    .wrd{font-family:sans-serif;font-size:15px;font-weight:500;}
+    .sub{font-family:sans-serif;font-size:10px;fill:#555;letter-spacing:0.03em;}
+    .div{stroke:#1e1e1e;stroke-width:0.5;}
+    .bar{stroke-width:1;}
+
+    @keyframes rowIn{from{opacity:0;transform:translateX(-14px);}to{opacity:1;transform:translateX(0);}}
+    @keyframes subFade{from{opacity:0;}to{opacity:1;}}
+    @keyframes glitch{
+      0%,100%{opacity:1;}
+      92%{opacity:1;}93%{opacity:0.15;}94%{opacity:1;}96%{opacity:0.35;}97%{opacity:1;}
+    }
+    @keyframes titlePulse{
+      0%,100%{opacity:0.4;}50%{opacity:1;}
+    }
+
+    .r1{animation:rowIn 0.5s ease forwards 0.2s;opacity:0;}
+    .r2{animation:rowIn 0.5s ease forwards 0.6s;opacity:0;}
+    .r3{animation:rowIn 0.5s ease forwards 1.0s;opacity:0;}
+    .r4{animation:rowIn 0.5s ease forwards 1.4s;opacity:0;}
+    .r5{animation:rowIn 0.5s ease forwards 1.8s;opacity:0;}
+    .r6{animation:rowIn 0.5s ease forwards 2.2s;opacity:0;}
+    .r7{animation:rowIn 0.5s ease forwards 2.6s;opacity:0;}
+
+    .sub1{animation:subFade 0.4s ease forwards 0.55s;opacity:0;}
+    .sub2{animation:subFade 0.4s ease forwards 0.95s;opacity:0;}
+    .sub3{animation:subFade 0.4s ease forwards 1.35s;opacity:0;}
+    .sub4{animation:subFade 0.4s ease forwards 1.75s;opacity:0;}
+    .sub5{animation:subFade 0.4s ease forwards 2.15s;opacity:0;}
+    .sub6{animation:subFade 0.4s ease forwards 2.55s;opacity:0;}
+    .sub7{animation:subFade 0.4s ease forwards 2.95s;opacity:0;}
+
+    .gl{animation:glitch 4s ease-in-out infinite;}
+    .tp{animation:titlePulse 3s ease-in-out infinite;}
+  </style>
+</defs>
+
+<rect class="bg" x="0" y="0" width="512" height="428" rx="12"/>
+
+<text x="256" y="26" text-anchor="middle" class="ttl tp">S · U · C · C · E · S · S</text>
+<line x1="20" y1="36" x2="492" y2="36" class="div"/>
+
+<g class="r1">
+  <text x="24" y="78" class="ltr gl" fill="#4f9eff">S</text>
+  <text x="70" y="66" class="wrd" fill="#4f9eff">Show up</text>
+  <text x="70" y="79" class="sub sub1">before you feel ready. before you feel like it.</text>
+  <line x1="70" y1="85" x2="490" y2="85" class="bar" stroke="#4f9eff" stroke-dashoffset="420" stroke-dasharray="420">
+    <animate attributeName="stroke-dashoffset" from="420" to="0" dur="0.6s" begin="0.55s" fill="freeze"/>
+  </line>
+</g>
+<line x1="20" y1="92" x2="492" y2="92" class="div"/>
+
+<g class="r2">
+  <text x="24" y="132" class="ltr gl" fill="#3ecfaa">U</text>
+  <text x="70" y="120" class="wrd" fill="#3ecfaa">Unstoppable</text>
+  <text x="70" y="133" class="sub sub2">not because nothing hits you. because nothing stops you.</text>
+  <line x1="70" y1="139" x2="490" y2="139" class="bar" stroke="#3ecfaa" stroke-dashoffset="420" stroke-dasharray="420">
+    <animate attributeName="stroke-dashoffset" from="420" to="0" dur="0.6s" begin="0.95s" fill="freeze"/>
+  </line>
+</g>
+<line x1="20" y1="146" x2="492" y2="146" class="div"/>
+
+<g class="r3">
+  <text x="24" y="186" class="ltr gl" fill="#f5c842">C</text>
+  <text x="70" y="174" class="wrd" fill="#f5c842">Consistency</text>
+  <text x="70" y="187" class="sub sub3">the only thing that separates finishers from starters.</text>
+  <line x1="70" y1="193" x2="490" y2="193" class="bar" stroke="#f5c842" stroke-dashoffset="420" stroke-dasharray="420">
+    <animate attributeName="stroke-dashoffset" from="420" to="0" dur="0.6s" begin="1.35s" fill="freeze"/>
+  </line>
+</g>
+<line x1="20" y1="200" x2="492" y2="200" class="div"/>
+
+<g class="r4">
+  <text x="24" y="240" class="ltr gl" fill="#e86f3a">C</text>
+  <text x="70" y="228" class="wrd" fill="#e86f3a">Commitment</text>
+  <text x="70" y="241" class="sub sub4">when motivation dies, this is what keeps you moving.</text>
+  <line x1="70" y1="247" x2="490" y2="247" class="bar" stroke="#e86f3a" stroke-dashoffset="420" stroke-dasharray="420">
+    <animate attributeName="stroke-dashoffset" from="420" to="0" dur="0.6s" begin="1.75s" fill="freeze"/>
+  </line>
+</g>
+<line x1="20" y1="254" x2="492" y2="254" class="div"/>
+
+<g class="r5">
+  <text x="24" y="294" class="ltr gl" fill="#a87ffc">E</text>
+  <text x="70" y="282" class="wrd" fill="#a87ffc">Everyday</text>
+  <text x="70" y="295" class="sub sub5">not when you feel good. not when convenient. everyday.</text>
+  <line x1="70" y1="301" x2="490" y2="301" class="bar" stroke="#a87ffc" stroke-dashoffset="420" stroke-dasharray="420">
+    <animate attributeName="stroke-dashoffset" from="420" to="0" dur="0.6s" begin="2.15s" fill="freeze"/>
+  </line>
+</g>
+<line x1="20" y1="308" x2="492" y2="308" class="div"/>
+
+<g class="r6">
+  <text x="24" y="348" class="ltr gl" fill="#e84a6f">S</text>
+  <text x="70" y="336" class="wrd" fill="#e84a6f">Struggle</text>
+  <text x="70" y="349" class="sub sub6">proof you're building something real.</text>
+  <line x1="70" y1="355" x2="490" y2="355" class="bar" stroke="#e84a6f" stroke-dashoffset="420" stroke-dasharray="420">
+    <animate attributeName="stroke-dashoffset" from="420" to="0" dur="0.6s" begin="2.55s" fill="freeze"/>
+  </line>
+</g>
+<line x1="20" y1="362" x2="492" y2="362" class="div"/>
+
+<g class="r7">
+  <text x="24" y="402" class="ltr gl" fill="#4fcf7a">S</text>
+  <text x="70" y="390" class="wrd" fill="#4fcf7a">Seriousness</text>
+  <text x="70" y="403" class="sub sub7">treat it like your life depends on it. because it does.</text>
+  <line x1="70" y1="409" x2="490" y2="409" class="bar" stroke="#4fcf7a" stroke-dashoffset="420" stroke-dasharray="420">
+    <animate attributeName="stroke-dashoffset" from="420" to="0" dur="0.6s" begin="2.95s" fill="freeze"/>
+  </line>
+</g>
+
+</svg>
