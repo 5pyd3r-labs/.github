@@ -14,7 +14,7 @@ No fluff. No forks-for-the-sake-of-it. Everything here is either actively used, 
 - Experiments that graduated from scratch
 
 <div align="center">
-  <img src="./banner.svg" alt="success acrostic banner">
+  <img src="banner.svg" alt="success acrostic banner">
 </div>
 
 ---
